@@ -185,20 +185,6 @@ header.legacy-header {
   transform: rotate(45deg);
 }
 
-/* Back-to-hub navigation, used on every tool page (not the hub itself) */
-header .back-home,
-.back-home {
-  display: inline-block;
-  font-size: 13px;
-  color: var(--ash-400);
-  text-decoration: none;
-  margin-bottom: 14px;
-}
-header .back-home:hover,
-.back-home:hover {
-  color: var(--gold);
-}
-
 h1 {
   font-size: 34px;
   color: var(--gold);
@@ -244,6 +230,19 @@ header p.subtitle,
   background: var(--ink-800);
   color: var(--gold);
 }
+
+/* ---------- Tool header (mirrors Boss Predictor) ---------- */
+.site-header{background:var(--ink-900);border-bottom:2px solid var(--gold-dim);padding:22px 24px 0;text-align:center}
+.site-header .brand{display:inline-flex;align-items:center;gap:8px;font:700 32.3px/1.5 var(--font-display);letter-spacing:.03em;color:var(--gold-bright);text-decoration:none}
+.site-header .brand:hover{text-decoration:underline}
+.site-header .brand-icon{font-size:27px}
+.site-header .brand-sub{margin:4px 0 16px;font:400 16px/1.5 var(--font-body);letter-spacing:.04em;text-transform:uppercase;color:var(--ash-200)}
+.site-header .site-nav{max-width:1080px;margin:0 auto;gap:28px;padding:12px 0;background:none;border:0;border-top:1px solid var(--ink-800)}
+.site-header .site-nav a{min-height:0;padding:5px 3px;border-radius:0;border-bottom:2px solid transparent;font:400 14.5px var(--font-display);letter-spacing:.08em;text-transform:uppercase}
+.site-header .site-nav a:hover{background:none}
+.site-header .site-nav a.active{background:none;color:var(--gold-bright);border-bottom-color:var(--gold)}
+.page-title{text-align:center;color:var(--ash-200);margin-bottom:28px}
+@media (max-width:620px){.site-header{padding:18px 12px 0}.site-header .brand-text{font-size:22px}.site-header .site-nav{gap:4px 16px}}
 
 /* ---------- Page container ---------- */
 main {
