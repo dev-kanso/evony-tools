@@ -2,7 +2,7 @@
   {
     "title": "Evony Resource Advisor",
     "description": "Forecast Food, Lumber, Stone, and Ore across all six marches, with custom schedules and gathering bonuses.",
-    "url": "https://warden-cmyk.github.io/evony-resource-advisor/",
+    "url": "https://dev-kanso.github.io/evony-resource-advisor/",
     "category": "Resources",
     "status": "Live",
     "icon": "📦",
@@ -11,7 +11,7 @@
   {
     "title": "Evony Prestige Tracker",
     "description": "Track prestige growth and progression.",
-    "url": "https://warden-cmyk.github.io/evony-prestige-tracker/",
+    "url": "https://dev-kanso.github.io/evony-prestige-tracker/",
     "category": "Growth",
     "status": "Live",
     "icon": "🏆",
@@ -20,7 +20,7 @@
   {
     "title": "Evony PvE Boss Predictor",
     "description": "Predict boss kills, wounded troops, and optimal marches using the Game-EvonyTKR battle engine.",
-    "url": "https://warden-cmyk.github.io/evony-boss-predictor/",
+    "url": "https://dev-kanso.github.io/evony-boss-predictor/",
     "category": "Combat",
     "status": "Live",
     "icon": "⚔️",
@@ -29,7 +29,7 @@
   {
     "title": "Evony Defense Action Planner",
     "description": "Find your highest-value next defense improvement — troops, buffs, and debuffs ranked by strategic priority.",
-    "url": "https://warden-cmyk.github.io/evony-defense-planner/",
+    "url": "https://dev-kanso.github.io/evony-defense-planner/",
     "category": "Defense",
     "status": "Live",
     "icon": "🛡️",
