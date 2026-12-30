@@ -3,7 +3,7 @@
 The central hub for the Evony Tools collection — a set of free, browser-based utilities for
 *Evony: The King's Return*.
 
-**Live site:** https://warden-cmyk.github.io/evony-tools/
+**Live site:** https://dev-kanso.github.io/evony-tools/
 
 This repository contains the hub site only. Each individual tool is maintained and deployed as its
 own GitHub Pages repository, and the hub links out to them.
@@ -21,10 +21,10 @@ own GitHub Pages repository, and the hub links out to them.
 
 | Tool | Category | Link |
 | --- | --- | --- |
-| Evony Resource Advisor | Resources | https://warden-cmyk.github.io/evony-resource-advisor/ |
-| Evony Prestige Tracker | Growth | https://warden-cmyk.github.io/evony-prestige-tracker/ |
-| Evony PvE Boss Predictor | Combat | https://warden-cmyk.github.io/evony-boss-predictor/ |
-| Evony Defense Action Planner | Defense | https://warden-cmyk.github.io/evony-defense-planner/ |
+| Evony Resource Advisor | Resources | https://dev-kanso.github.io/evony-resource-advisor/ |
+| Evony Prestige Tracker | Growth | https://dev-kanso.github.io/evony-prestige-tracker/ |
+| Evony PvE Boss Predictor | Combat | https://dev-kanso.github.io/evony-boss-predictor/ |
+| Evony Defense Action Planner | Defense | https://dev-kanso.github.io/evony-defense-planner/ |
 
 ## Project structure
 
@@ -72,7 +72,7 @@ workflow at `.github/workflows/pages.yml` publishes the repository contents on e
 default branch.
 
 To enable it, go to **Settings → Pages** and set the source to **GitHub Actions**. The site then
-publishes to https://warden-cmyk.github.io/evony-tools/.
+publishes to https://dev-kanso.github.io/evony-tools/.
 
 Deploying from a branch (**Settings → Pages → Deploy from a branch**, root folder) also works if you
 prefer not to use Actions; the `.nojekyll` file keeps Pages from running the content through Jekyll
